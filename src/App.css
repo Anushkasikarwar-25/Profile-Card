@@ -1,0 +1,65 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background-color: #f0f4f8;
+}
+
+.profile-card {
+  width: 90%;
+  max-width: 650px;
+  box-sizing: border-box;
+  margin: 100px auto;
+  padding: 30px 25px;
+  text-align: center;
+  background-color: white;
+  border-radius: 15px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.15);
+}
+
+.profile-card h1 {
+  color: #1a1a1c;
+  font-size: 30px;
+  overflow-wrap: break-word;
+}
+
+.profile-card h2 {
+  color: #171616;
+  margin-top: 25px;
+  font-size: 24px;
+  overflow-wrap: break-word;
+}
+
+.profile-card p {
+  color: #666;
+  font-size: 16px;
+  line-height: 1.6;
+  overflow-wrap: break-word;
+}
+
+.profile-card .fun-fact {
+  margin-top: 20px;
+}
+
+
+@media (max-width: 600px) {
+  .profile-card {
+    width: calc(100% - 30px);
+    margin: 40px auto;
+    padding: 25px 15px;
+  }
+
+  .profile-card h1 {
+    font-size: 25px;
+  }
+
+  .profile-card h2 {
+    font-size: 20px;
+  }
+
+  .profile-card p {
+    font-size: 15px;
+  }
+}
+
+
+
